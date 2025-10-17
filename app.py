@@ -1,3 +1,4 @@
+pip install --upgrade pip
 try:
     import streamlit as st
     import pickle
